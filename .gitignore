@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+*.db
+*.db-*
+*.sqlite
+*.sqlite3
+*.clean.db
+*.decrypt.db
+*.json
+*.csv
+*.txt
+qq_exports/
+output/
+work/

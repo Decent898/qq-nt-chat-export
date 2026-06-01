@@ -1,0 +1,4 @@
+interface:
+  display_name: "QQ NT Chat Export"
+  short_description: "Export QQ NT chats from local databases."
+  default_prompt: "Use $qq-nt-chat-export to export QQ NT chat records for a group, person, or keyword from my local account data."
